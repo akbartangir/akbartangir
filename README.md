@@ -18,7 +18,7 @@ From June 2025 to May 2026 I worked as a Network Management and Optimization Tra
 
 ## Events
 
-I went to AWS Community Day Central Asia in Tashkent in May 2024. I joined C++Online 2025, an online conference, in February 2025.
+I went to AWS Community Day Central Asia in Tashkent and Meeting C++2026 in Berlin. I joined C++Online 2025, an online conference.
 
 ## Plans
 
