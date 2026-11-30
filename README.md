@@ -1,24 +1,25 @@
-![chappie_and_dog](https://github.com/akbarajou/akbarajou/assets/124685349/c70436c5-f4c3-4519-abc9-3adb31291c3b)
+# Hi there, it is Akbar
 
-<h1 align="center">Hi there, I'm Akbar</h1>
-<h3 align="center">Software Engineer</h3>
+I study Computer Science for Autonomous Systems at Eötvös Loránd University.
 
-- 🌱 I’m currently learning **Java, Data structure and Algorithm**
+## About me
 
-- 📫 How to reach me **202290398@ajou.uz**
+I work mostly with C++ and I know some Java and Python. I like writing code and test it.
 
-- ⚡ Fun fact **It's my collage GitHub profile**
+From June 2025 to May 2026 I worked as a Network Management and Optimization Trainee Engineer at Nokia in Tashkent. I helped configure services and fix problems in a network management system. I also wrote documentation and worked with other teams.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/akbartangir" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="akbartangir" height="30" width="40" /></a>
-<a href="https://stackoverflow.com/users/16598116" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="16598116" height="30" width="40" /></a>
-</p>
+## Projects
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a>  <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=akbarajou&show_icons=true&locale=en&layout=compact" alt="akbarajou" /></p>
+**TradeFin** is a crypto exchange simulation written in C++. Users place bids and asks. The program matches orders by price and then by time. I built the matching logic and the data structures.
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=akbarajou&show_icons=true&locale=en" alt="akbarajou" /></p>
+**Recipe Finder** is a Telegram bot written in Python with Aiogram. You send it the ingredients you have. It suggests recipes you can cook.
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=akbarajou&" alt="akbarajou" /></p>
+**DConverter** is a number converter written in Java. It converts between binary, octal, decimal and hexadecimal. It checks the input before it converts.
+
+## Events
+
+I went to AWS Community Day Central Asia in Tashkent in May 2024. I joined C++Online 2025, an online conference, in February 2025.
+
+## Plans
+
+I am planning to start working at tech company.
