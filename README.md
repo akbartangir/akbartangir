@@ -1,14 +1,11 @@
-# Hi there, it is Akbar
+# It is Akbar
 
 I study Computer Science for Autonomous Systems at Eötvös Loránd University.
 
-## About me
-
-I work mostly with C++ and I know some Java and Python. I like writing code and test it.
-
+*About me:* I work mostly with C++ and I know some Java and Python. I like writing code and test it.
 From June 2025 to May 2026 I worked as a Network Management and Optimization Trainee Engineer at Nokia in Tashkent. I helped configure services and fix problems in a network management system. I also wrote documentation and worked with other teams.
 
-## Projects
+*I did some projects:*
 
 **TradeFin** is a crypto exchange simulation written in C++. Users place bids and asks. The program matches orders by price and then by time. I built the matching logic and the data structures.
 
@@ -16,10 +13,6 @@ From June 2025 to May 2026 I worked as a Network Management and Optimization Tra
 
 **DConverter** is a number converter written in Java. It converts between binary, octal, decimal and hexadecimal.
 
-## Events
 
-I went to AWS Community Day Central Asia in Tashkent and Meeting C++2026 in Berlin. I joined C++Online 2025, an online conference.
-
-## Plans
-
+And I also went to AWS Community Day Central Asia in Tashkent and Meeting C++2026 in Berlin. I joined C++Online 2025, an online conference.
 I am planning to start working at tech company.
