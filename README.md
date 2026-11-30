@@ -14,7 +14,7 @@ From June 2025 to May 2026 I worked as a Network Management and Optimization Tra
 
 **Recipe Finder** is a Telegram bot written in Python with Aiogram. You send it the ingredients you have. It suggests recipes you can cook.
 
-**DConverter** is a number converter written in Java. It converts between binary, octal, decimal and hexadecimal. It checks the input before it converts.
+**DConverter** is a number converter written in Java. It converts between binary, octal, decimal and hexadecimal.
 
 ## Events
 
